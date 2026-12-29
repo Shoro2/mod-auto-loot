@@ -63,6 +63,7 @@
 #include "Item.h"
 #include "DBCStores.h"
 #include "GameObject.h"
+#include "ObjectMgr.h"
 #include "CellImpl.h"
 #include "GridNotifiers.h"
 #include "GridNotifiersImpl.h"

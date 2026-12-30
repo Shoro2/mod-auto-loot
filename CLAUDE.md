@@ -10,7 +10,7 @@
 > Mechanics details (hooks, function signatures, flow): see [`functions.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/module-repos/mod-auto-loot/functions.md).
 > File layout: see [`data_structure.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/module-repos/mod-auto-loot/data_structure.md).
 > Commit history: see [`log.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/module-repos/mod-auto-loot/log.md).
-> Project-wide context: see [`share-public/AI_GUIDE.md`](https://github.com/Shoro2/share-public/blob/main/AI_GUIDE.md).
+> Project-wide context: see [`share-public/docs/00-INDEX.md`](https://github.com/Shoro2/share-public/blob/main/docs/00-INDEX.md).
 
 ## What is mod-auto-loot?
 
